@@ -1,0 +1,24 @@
+{
+  "model": "internal",
+  "llm_url": "",
+  "llm_token": "",
+  "cli": [],
+  "cli_local_port": 0,
+  "repository": "",
+  "remote_mcp": {},
+  "brief_mcp": {},
+  "session_calls": 200,
+  "session_tokens": 500000,
+  "max_parallel": 2,
+  "services": {
+    "HARNESS_TIMEZONE": "Europe/Moscow",
+    "HARNESS_MORNING": "",
+    "HARNESS_CA_FILE": "",
+    "EWS_URL": "",
+    "EWS_TOKEN": "",
+    "JIRA_URL": "",
+    "JIRA_TOKEN": "",
+    "CONFLUENCE_URL": "",
+    "CONFLUENCE_TOKEN": ""
+  }
+}
